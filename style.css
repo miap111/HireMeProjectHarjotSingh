@@ -36,3 +36,31 @@ body{
         fill: #B2C6B3;
         letter-spacing: 2px;
     }
+
+body {
+  --s: 60px;
+  --c: #1E2A48;
+  
+  --_g: #0000 52%,var(--c) 54% 57%,#0000 59%;
+  background: 
+   radial-gradient(farthest-side at -33.33% 50%,var(--_g)) 0 calc(var(--s)/2),
+   radial-gradient(farthest-side at 50% 133.33%,var(--_g)) calc(var(--s)/2) 0,
+   radial-gradient(farthest-side at 133.33% 50%,var(--_g)),
+   radial-gradient(farthest-side at 50% -33.33%,var(--_g)),
+   #111E3E;
+  background-size: calc(var(--s)/4.667) var(--s),var(--s) calc(var(--s)/4.667);
+}
+
+
+.circular_image {
+  width: 30em;
+  height: 30em;
+  border-radius: 50%;
+  overflow: hidden;
+  background-color: blue;
+  margin: auto;
+}
+.circular_image img{
+  width:100%;
+  height:100%;
+}
